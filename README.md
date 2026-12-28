@@ -138,7 +138,12 @@
 
 **[저장소 ↗](https://github.com/NetworkEngineer-KR/BareunMom)　 ·　 [화면·3D 코드 ↗](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/assets/www)　 ·　 [Android 코드 ↗](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/java)**
 
+<details>
+<summary><b>시스템 구성도 펼쳐보기</b></summary>
+
 [![바른몸 시스템 구성도](https://raw.githubusercontent.com/NetworkEngineer-KR/BareunMom/main/docs/images/architecture.png)](https://github.com/NetworkEngineer-KR/BareunMom/blob/main/docs/images/architecture.png)
+
+</details>
 
 <br>
 
