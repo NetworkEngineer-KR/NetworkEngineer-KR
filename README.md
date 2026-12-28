@@ -128,6 +128,34 @@
 
 <br>
 
+[![바른몸 · 3D 해부학·운동 가이드](https://raw.githubusercontent.com/NetworkEngineer-KR/BareunMom/main/docs/images/profile-card.svg)](https://github.com/NetworkEngineer-KR/BareunMom)
+
+### 근육을 누르면 해부학, 운동을 고르면 3D 동작
+
+**여민쌤의 바른몸**　·　트레이너·물리치료사·고객용 Android 앱
+
+근육 54개와 질환 32개의 설명, 운동 68개와 검사 68개의 3D 시연을 담은 앱입니다. 아픈 곳이나 목표를 글로 적으면 운동을 추천하고 주간 스케줄을 짜 줍니다. 모든 기능이 인터넷 없이 기기 안에서 동작합니다.
+
+**[저장소 ↗](https://github.com/NetworkEngineer-KR/BareunMom)　 ·　 [화면·3D 코드 ↗](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/assets/www)　 ·　 [Android 코드 ↗](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/java)**
+
+<details>
+<summary><b>3D 동작과 구현 방식 펼쳐보기</b></summary>
+
+[![바른몸 운동 3D 시연 9가지](https://raw.githubusercontent.com/NetworkEngineer-KR/BareunMom/main/docs/images/exercises.gif)](https://github.com/NetworkEngineer-KR/BareunMom)
+
+### 기능별 구현 방식
+
+| 기능 | 구현 방식 |
+| :--- | :--- |
+| **3D 동작** | WebGL로 만든 3D 엔진이 손발이 닿을 위치에 맞춰 팔다리 각도를 계산합니다. |
+| **근육 강조** | 해부 데이터의 근육 위치를 3D 사람에 옮겨 운동마다 쓰는 근육을 붉게 표시합니다. |
+| **추천·스케줄** | 서버 없이 규칙 기반으로 문장을 해석해 운동과 주간 계획을 만듭니다. |
+| **개인정보** | 인터넷 권한이 없고, 기록은 기기 안에만 저장합니다. |
+
+</details>
+
+<br>
+
 # About
 
 | 구분 | 내용 |
