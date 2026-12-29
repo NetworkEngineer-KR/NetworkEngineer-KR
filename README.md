@@ -72,78 +72,68 @@
 
 # Projects
 
-[![핀코어뱅크 · 금융 데이터센터 코어 이중화](https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/fincore.svg)](https://github.com/NetworkEngineer-KR/bank-network-virtualization)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 단일 회선 장애 테스트에서 약 3초 만에 통신 복구
+<a href="https://github.com/NetworkEngineer-KR/bank-network-virtualization"><img width="100%" alt="핀코어뱅크 · 금융 데이터센터 코어 이중화" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/fincore.svg" /></a>
 
-**주센터 코어 담당**　·　RAPA 최종 프로젝트　·　5인 팀
+### 핀코어뱅크
 
-가상화 팀과 서버별 통신 경로를 정하고, Cisco Nexus 두 대를 vPC로 묶었습니다. LACP Fast를 적용한 뒤 회선을 직접 끊어 남은 경로로 통신이 복구되는 시간을 측정했습니다.
+**단일 회선 장애에서 약 3초 만에 통신 복구**
 
-**[저장소 ↗](https://github.com/NetworkEngineer-KR/bank-network-virtualization)　 ·　 [네트워크 구성도 ↗](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)　 ·　 [가상화 구성도 ↗](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/virtualization-architecture.png)**
+- **역할**: 주센터 코어 담당 · RAPA 최종 프로젝트 · 5인 팀
+- **내용**: Cisco Nexus 두 대를 vPC로 묶고 LACP Fast 적용 후, 회선을 직접 끊어 복구 시간 측정
+- **기술**: Cisco Nexus, vPC, LACP, VRF, OSPF
+- **링크**: [저장소](https://github.com/NetworkEngineer-KR/bank-network-virtualization) | [네트워크 구성도](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png) | [가상화 구성도](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/virtualization-architecture.png)
 
-<details>
-<summary><b>구성도와 검증 결과 3건 펼쳐보기</b></summary>
+</td>
+<td width="50%" valign="top">
 
-[![핀코어뱅크 네트워크 구성도](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)
+<a href="https://github.com/NetworkEngineer-KR/onebox-datacenter"><img width="100%" alt="원박스 데이터센터 · 서버 한 대 안의 가상 데이터센터" src="https://raw.githubusercontent.com/NetworkEngineer-KR/onebox-datacenter/main/images/onebox-card.svg" /></a>
 
-### 장애 조건별 테스트
+### 원박스 데이터센터
 
-| 테스트 | 확인 방법 | 실습 결과 |
-| :--- | :--- | :--- |
-| **회선 단절** | LACP Fast 적용 후 멤버 링크 하나를 끊고 통신 재개 시점 측정 | **약 3초 후 복구** |
-| **Keepalive 단절** | Peer-Link가 정상인 상태로 Keepalive 경로만 차단 | **기존 통신 유지** |
-| **라우팅 분리** | 계정계·정보계·관리망의 VRF별 라우팅 테이블 대조 | **업무망별 경로 분리 확인** |
+**서버 한 대를 테넌트별 가상 데이터센터 두 개로 분리**
 
-</details>
+- **역할**: 개인 프로젝트 · 설계, 구축, 검증 전 과정
+- **내용**: VLAN·vSwitch로 테넌트 격리, 저장소 유지보수 모드 시 VM 3대 자동 이동(Storage DRS), NSX T0/T1 오버레이
+- **기술**: vSphere 8, vSAN ESA, iSCSI, VCHA, NSX
+- **링크**: [저장소](https://github.com/NetworkEngineer-KR/onebox-datacenter) | [논리 구성도](https://github.com/NetworkEngineer-KR/onebox-datacenter/blob/main/images/architecture.svg) | [명령 모음](https://github.com/NetworkEngineer-KR/onebox-datacenter/blob/main/docs/commands.md)
 
-<br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[![첫걸음 · AIoT 신생아 케어 모니터링](https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/babycare.svg)](https://github.com/NetworkEngineer-KR/BabyCare)
+<a href="https://github.com/NetworkEngineer-KR/BabyCare"><img width="100%" alt="첫걸음 · AIoT 신생아 케어 모니터링" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/babycare.svg" /></a>
 
-### 센서 수치와 실시간 영상을 하나의 앱으로
+### 첫걸음
 
-**서버·Android 개발 및 배포 담당**　·　성결대학교 졸업작품
+**센서 수치와 실시간 영상을 하나의 앱으로**
 
-보호자가 아기의 상태와 방 안 환경을 함께 볼 수 있도록 Node.js 서버와 Android 앱을 연결했습니다. 온습도와 체온은 Socket.IO로 갱신하고, 카메라 영상은 HLS로 재생하도록 구현했습니다.
+- **역할**: 서버·Android 개발 및 배포 · 성결대학교 졸업작품
+- **내용**: 온습도·체온은 Socket.IO로 실시간 갱신, 카메라 영상은 HLS로 재생, 서버는 Docker 이미지로 Kubernetes에 배포
+- **기술**: Node.js, Socket.IO, HLS, Docker, Kubernetes
+- **링크**: [저장소](https://github.com/NetworkEngineer-KR/BabyCare) | [서버 코드](https://github.com/NetworkEngineer-KR/BabyCare/tree/main/nodeserver) | [Android 코드](https://github.com/NetworkEngineer-KR/BabyCare/tree/main/Android) | [시스템 구성도](https://github.com/NetworkEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)
 
-**[저장소 ↗](https://github.com/NetworkEngineer-KR/BabyCare)　 ·　 [서버 코드 ↗](https://github.com/NetworkEngineer-KR/BabyCare/tree/main/nodeserver)　 ·　 [Android 코드 ↗](https://github.com/NetworkEngineer-KR/BabyCare/tree/main/Android)**
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>시스템 구성도와 데이터 처리 방식 펼쳐보기</b></summary>
+<a href="https://github.com/NetworkEngineer-KR/BareunMom"><img width="100%" alt="바른몸 · 3D 해부학·운동 가이드" src="https://raw.githubusercontent.com/NetworkEngineer-KR/BareunMom/main/docs/images/profile-card.svg" /></a>
 
-[![첫걸음 시스템 구성도](https://github.com/NetworkEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)](https://github.com/NetworkEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)
+### 여민쌤의 바른몸
 
-### 데이터별 처리 방식
+**근육을 누르면 해부학, 운동을 고르면 3D 동작**
 
-| 데이터 | 구현 방식 |
-| :--- | :--- |
-| **온습도·체온** | 센서 값이 바뀌면 Socket.IO로 Android 앱에 전달해 화면을 갱신했습니다. |
-| **카메라 영상** | HLS로 영상을 전송하고 앱에서 스트림을 재생하도록 구현했습니다. |
-| **분석 결과** | Node.js와 Flask를 연동해 앱에서 분석 결과를 확인할 수 있게 했습니다. |
+- **구분**: 트레이너·물리치료사·고객용 Android 앱
+- **내용**: 근육 54개·질환 32개 설명, 운동 68개·검사 68개의 3D 시연, 인터넷 없이 기기 안에서 동작
+- **기술**: Android(Java), WebView, WebGL 3D(GPU 스키닝·IK)
+- **링크**: [저장소](https://github.com/NetworkEngineer-KR/BareunMom) | [화면·3D 코드](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/assets/www) | [Android 코드](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/java) | [시스템 구성도](https://github.com/NetworkEngineer-KR/BareunMom/blob/main/docs/images/architecture.png)
 
-서버를 Docker 이미지로 만들고 Kubernetes에 배포했습니다.
-
-</details>
-
-<br>
-
-[![바른몸 · 3D 해부학·운동 가이드](https://raw.githubusercontent.com/NetworkEngineer-KR/BareunMom/main/docs/images/profile-card.svg)](https://github.com/NetworkEngineer-KR/BareunMom)
-
-### 근육을 누르면 해부학, 운동을 고르면 3D 동작
-
-**여민쌤의 바른몸**　·　트레이너·물리치료사·고객용 Android 앱
-
-근육 54개와 질환 32개의 설명, 운동 68개와 검사 68개의 3D 시연을 담은 앱입니다. 아픈 곳이나 목표를 글로 적으면 운동을 추천하고 주간 스케줄을 짜 줍니다. 모든 기능이 인터넷 없이 기기 안에서 동작합니다.
-
-**[저장소 ↗](https://github.com/NetworkEngineer-KR/BareunMom)　 ·　 [화면·3D 코드 ↗](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/assets/www)　 ·　 [Android 코드 ↗](https://github.com/NetworkEngineer-KR/BareunMom/tree/main/app/src/main/java)**
-
-<details>
-<summary><b>시스템 구성도 펼쳐보기</b></summary>
-
-[![바른몸 시스템 구성도](https://raw.githubusercontent.com/NetworkEngineer-KR/BareunMom/main/docs/images/architecture.png)](https://github.com/NetworkEngineer-KR/BareunMom/blob/main/docs/images/architecture.png)
-
-</details>
+</td>
+</tr>
+</table>
 
 <br>
 
