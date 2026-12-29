@@ -28,7 +28,7 @@
 <path d="M842 229 H861 L869 219 L878 239 L890 214 L900 229 H947" fill="none" stroke="#69f2df" stroke-width="10" opacity=".1"/><path d="M842 229 H861 L869 219 L878 239 L890 214 L900 229 H947" fill="none" stroke="#69f2df" stroke-width="2.5"/><circle r="4" fill="#fff"><animateMotion path="M842 229 H861 L869 219 L878 239 L890 214 L900 229 H947" dur="3.8s" repeatCount="indefinite"/></circle>
 <g font-family="Noto Sans CJK KR,Malgun Gothic,sans-serif">
 <path d="M42 45h30" stroke="#d0b4ff" stroke-width="4"/>
-<text x="85" y="51" fill="#d0b4ff" font-size="18" font-weight="700" letter-spacing="3" xml:space="preserve">02   /   AIoT</text>
+<text x="85" y="51" fill="#d0b4ff" font-size="18" font-weight="700" letter-spacing="3" xml:space="preserve">03   /   AIoT</text>
 <text x="39" y="130" font-size="56" font-weight="bold" fill="#ffffff" letter-spacing="-2">첫걸음</text>
 <text x="42" y="177" fill="#e4ecff" font-size="28" font-weight="500">신생아 케어 모니터링</text>
 <path d="M42 215H450" stroke="#d0b4ff" opacity=".28"/>
